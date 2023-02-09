@@ -1,4 +1,5 @@
 #ifndef _WIN32
+#ifndef __EMSCRIPTEN__
 
 #include "timer_posix.h"
 
@@ -78,4 +79,5 @@ void Timer::set(const Timestamp& timestamp) {
   this->cond.signal();
 }
 
+#endif // __EMSCRIPTEN__
 #endif // _WIN32
